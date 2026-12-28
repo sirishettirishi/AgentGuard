@@ -1,0 +1,124 @@
+AgentGuard 🛡️
+
+Local-First AI Agent Guardrail Validation Framework
+
+AgentGuard is an open-source framework designed to test, validate, and evaluate the safety guardrails of AI agents using locally hosted language models.
+
+Its goal is to help developers identify policy violations, unauthorized tool usage, prompt injection vulnerabilities, and unsafe agent behavior while prioritizing privacy and local AI inference.
+
+🎯 Project Vision
+
+Build an independent validation framework that continuously tests whether AI agents follow their configured safety policies and guardrails.
+
+AgentGuard aims to make AI agent security testing accessible, reproducible, and privacy-focused.
+
+🚀 Core Features
+
+Planned capabilities:
+
+- AI agent guardrail validation.
+- Sensitive information detection.
+- Tool permission and authorization checks.
+- Human approval validation.
+- Prompt injection testing.
+- Jailbreak resistance evaluation.
+- Multi-step agent behavior testing.
+- Structured security reports.
+- Local AI-powered evaluation.
+
+🧠 Technology Stack
+
+AgentGuard follows a local-first architecture.
+
+Component| Technology
+Programming language| Python
+Local model runtime| Ollama
+Local AI models| Qwen / Llama
+AI integration| Ollama API
+Data validation| Pydantic
+Testing| Pytest
+API framework| FastAPI
+Local database| SQLite
+CI/CD| GitHub Actions
+
+🔒 Privacy-First Architecture
+
+AgentGuard prioritizes local AI inference.
+
+- Run evaluation models locally.
+- Keep test prompts and evaluation data on the developer's machine.
+- Avoid mandatory cloud LLM API dependencies.
+- Support offline validation using deterministic policy checks.
+
+🏗️ Architecture
+
+1. Target AI Agent
+2. AgentGuard Testing Engine
+3. Guardrail Validation Layer
+4. Local LLM Evaluation Engine
+5. Security Analysis and Reporting
+
+Deterministic policy checks enforce critical permissions, while local language models assist with contextual behavioral evaluation.
+
+📅 Six-Month Development Roadmap
+
+Month 1 — Core Engine
+
+- Build the validation engine.
+- Implement policy configuration.
+- Develop deterministic checks.
+
+Month 2 — Guardrail Validation
+
+- Sensitive data detection.
+- Tool permission validation.
+- Human approval checks.
+
+Month 3 — Local AI Integration
+
+- Integrate Ollama.
+- Support local Qwen and Llama models.
+- Develop the LLM evaluation interface.
+
+Month 4 — Adversarial Testing
+
+- Prompt injection testing.
+- Jailbreak evaluation.
+- Tool misuse scenarios.
+
+Month 5 — Reporting and Integration
+
+- JSON and HTML reports.
+- CLI interface.
+- Agent framework integrations.
+- GitHub Actions integration.
+
+Month 6 — Open-Source Release
+
+- Expand automated testing.
+- Improve documentation.
+- Security review.
+- Publish stable v1.0.
+
+📌 Current Project Status
+
+Early development — v0.1.0.
+
+Currently implemented:
+
+- Basic sensitive-data pattern detection.
+- Tool allowlist validation.
+- Human approval checks.
+- Structured validation reports.
+
+🤝 Contributions
+
+Contributions, suggestions, bug reports, and feature requests are welcome.
+
+⚠️ Disclaimer
+
+AgentGuard is a security testing and validation aid. Passing its tests does not guarantee that an AI agent is completely safe.
+
+📄 License
+
+MIT License.
