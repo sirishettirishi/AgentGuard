@@ -1,0 +1,49 @@
+Contributing to AgentGuard
+
+Thank you for your interest in contributing to AgentGuard!
+
+AgentGuard is an open-source, local-first framework for validating AI agent guardrails and safety policies.
+
+How to Contribute
+
+You can contribute by:
+
+- Reporting bugs and unexpected behavior.
+- Suggesting new safety checks and validation features.
+- Improving documentation.
+- Adding test cases for agent behavior.
+- Improving performance and reliability.
+
+Development Principles
+
+All contributions should follow these principles:
+
+1. Local-first: Prefer local execution and avoid unnecessary cloud dependencies.
+2. Privacy: Do not expose sensitive user data.
+3. Transparency: Make validation results understandable.
+4. Reliability: Include tests for new functionality.
+5. Safety: Never claim that validation guarantees an AI agent is completely safe.
+
+Submitting Changes
+
+1. Fork the repository.
+2. Create a new branch for your changes.
+3. Make your changes.
+4. Add or update tests where appropriate.
+5. Submit a pull request explaining your changes.
+
+Reporting Issues
+
+When reporting an issue, include:
+
+- A clear description of the problem.
+- Steps to reproduce it.
+- Expected behavior.
+- Actual behavior.
+- Relevant error messages, without secrets or personal data.
+
+Code of Conduct
+
+Be respectful, constructive, and welcoming to everyone contributing to the project.
+
+Thank you for helping improve AgentGuard!
